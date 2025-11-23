@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ML API</title>
+
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Pacifico" type="text/css">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            background-image: url("{{ url_for('static', filename='image.png') }}");
+            margin-top: 100px;
+            margin-bottom: 100px;
+            margin-left: 500px;
+            margin-right: 150px;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <div class="login">
+        <h1>Crop Pridiction Model</h1>
+        <form action="{{url_for('pridict')}}" method="post">
+
+            <input type="text" name="Nitrogen" placeholder="Nitrogen" required="required">
+            <br>
+            <input type="text" name="Phosphorous" placeholder="Phosphorous" required="required">
+            <br>
+            <input type="text" name="Potassium" placeholder="Potassium" required="required">
+            <br>
+            <input type="text" name="temperature" placeholder="temperature" required="required">
+
+            <input type="text" name="Humidity" placeholder="Humidity" required="required">
+
+            <input type="text" name="Ph" placeholder="Ph" required="required">
+
+            <input type="text" name="RainFall" placeholder="RainFall" required="required">
+
+
+            <button class="submit" type="submit">Predict</button>
+
+
+        </form>
+
+        <h1 id="pridi">
+            {{pridiction_text}}
+        </h1>
+
+    </div>
+
+</body>
+
+</html>

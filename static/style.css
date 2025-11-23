@@ -1,0 +1,43 @@
+body {
+    background-image: url("image.png");
+    background-image: cover;
+    background-image: url(image.png);
+
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-left: 500px;
+    margin-right: 150px;
+    background-size: cover;
+
+}
+
+input,
+select,
+textarea {
+    width: 50%;
+    /* Makes fields full width */
+    padding: 12px;
+    border: 1px solid #ccc;
+
+    /* Rounded corners */
+    box-sizing: border-box;
+    /* Includes padding in width calculation */
+    margin-top: 6px;
+    margin-bottom: 16px;
+    resize: vertical;
+    border-radius: 8px;
+    background-color: bisque;
+
+
+
+
+    /* Allows vertical resizing of textareas */
+}
+
+button {
+    width: 20%;
+    height: 35px;
+    resize: horizontal;
+    border-radius: 8px;
+    background-color: rgb(85, 181, 181);
+}
